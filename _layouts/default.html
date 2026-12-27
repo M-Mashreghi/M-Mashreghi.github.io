@@ -8,13 +8,19 @@ layout: compress
 <html lang="{{ site.locale | slice: 0,2 }}" class="no-js">
 
   <head>
+    <meta charset="utf-8">
+    <meta name="robots" content="noindex">
+    <title>Home</title>
+    {% comment %} SITE HIDDEN: remove this comment pair and the one in <body> to show the site again
     {% include head.html %}
     {% include head/custom.html %}
     <title>{{ page.title }}</title>
     <link rel="icon" type="image/x-icon" href="/images/laptop_netbook_computer_icon_261866.ico">
+    {% endcomment %}
   </head>
 
   <body>
+    {% comment %} SITE HIDDEN
 
     <script src="{{ '/assets/js/progressbar.js' }}"></script>
     <div id="progress-bar"></div>
@@ -41,6 +47,7 @@ layout: compress
     {% include scripts.html %}
     {% include toggle-code.html %}
 
+    {% endcomment %}
   </body>
 </html>
 
