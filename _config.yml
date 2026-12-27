@@ -127,8 +127,9 @@ author:
 include:
   - .htaccess
   - _pages
-  - files
+  # - files
 exclude:
+  - files
   - "*.sublime-project"
   - "*.sublime-workspace"
   - .asset-cache
